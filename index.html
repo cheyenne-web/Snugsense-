@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Primary Meta Tags -->
+  <title>SnugSense — Smart Baby Swaddle with Heart Rate & Temperature Monitoring</title>
+  <meta name="description" content="A soft, washable baby swaddle with integrated sensors that monitor heart rate and temperature in real time. Peace of mind for new parents.">
+  <meta name="theme-color" content="#4A7C9B">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="SnugSense — Peace of mind, softly wrapped.">
+  <meta property="og:description" content="Heart rate and temperature monitoring, built right into the comfort they're already in.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="/assets/lifestyle-baby-swaddle.png">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="/css/styles.css">
+
+  <!-- Favicon (inline SVG) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M4 16 Q6 4 14 7 Q19 9 22 16 Q25 9 30 7 Q38 4 40 16 Q40 24 32 28 Q25 31 22 26 Q19 31 12 28 Q4 24 4 16Z' fill='none' stroke='%234A7C9B' stroke-width='2'/%3E%3Cpolyline points='12,15 17,15 19,11 21,21 23,15 28,15' fill='none' stroke='%234A7C9B' stroke-width='1.5'/%3E%3C/svg%3E">
+</head>
+<body>
+
+  <!-- ===== Navigation ===== -->
+  <nav class="nav" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <a href="#hero" class="nav-logo" aria-label="SnugSense home">
+        <img src="/assets/snugsense-logo.png" alt="SnugSense" loading="eager">
+      </a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links">
+        <a href="#product">Product</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#features">Features</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#product" class="btn btn-primary nav-cta">Buy Now</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== Hero Section ===== -->
+  <section class="hero" id="hero" aria-label="Hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+            <path d="M2 17l10 5 10-5"/>
+            <path d="M2 12l10 5 10-5"/>
+          </svg>
+          Now Accepting Pre-Orders
+        </div>
+
+        <h1 class="hero-title">
+          Peace of mind,<br>
+          <span class="highlight">softly wrapped.</span>
+        </h1>
+
+        <p class="hero-subtitle">
+          Heart rate and temperature monitoring, built right into the comfort 
+          they're already in. No extra foot wraps. No separate devices.
+        </p>
+
+          <div class="hero-ctas">
+          <a href="https://buy.stripe.com/eVqdR93mAeTNbZm5tibV600" class="btn btn-primary" target="_blank">Buy Now — $49.99</a>
+          <a href="#how-it-works" class="btn btn-secondary">See How It Works</a>
+        </div>
+
+        <div class="hero-trust">
+          <div class="trust-item">
+            <span class="icon-circle">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4A7C9B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+            </span>
+            FDA Registered
+          </div>
+          <div class="trust-item">
+            <span class="icon-circle">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4A7C9B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+            </span>
+            CPSIA Certified
+          </div>
+          <div class="trust-item">
+            <span class="icon-circle">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4A7C9B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 3v18h18"/>
+                <path d="M7 16l4-8 4 4 4-6"/>
+              </svg>
+            </span>
+            50+ Machine Washes
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <img src="/assets/lifestyle-baby-swaddle.png" alt="Peacefully sleeping baby wrapped in SnugSense swaddle" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Features Section ===== -->
+  <section class="section features" id="features" aria-label="Features">
+    <div class="container">
+      <h2 class="section-title fade-in">What SnugSense Monitors</h2>
+      <p class="section-subtitle fade-in">
+        Real-time insights that give you peace of mind, without the complexity.
+      </p>
+
+      <div class="features-grid">
+        <!-- Heart Rate -->
+        <div class="feature-card fade-in fade-in-delay-1">
+          <div class="feature-icon feature-icon-heart">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+            </svg>
+          </div>
+          <h3>Heart Rate</h3>
+          <p>Real-time BPM tracking with gentle alerts for unusual patterns. Know their little heart is doing great.</p>
+          <ul class="feature-details">
+            <li>Continuous PPG monitoring</li>
+            <li>Custom threshold alerts</li>
+            <li>Trend history &amp; patterns</li>
+            <li>Shareable reports for pediatrician</li>
+          </ul>
+        </div>
+
+        <!-- Temperature -->
+        <div class="feature-card fade-in fade-in-delay-2">
+          <div class="feature-icon feature-icon-temp">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/>
+            </svg>
+          </div>
+          <h3>Temperature</h3>
+          <p>Continuous skin temperature monitoring with trend view. Catch fevers early, sleep soundly.</p>
+          <ul class="feature-details">
+            <li>±0.1°C clinical accuracy</li>
+            <li>Trend graphs over time</li>
+            <li>Fever alert notifications</li>
+            <li>Skin &amp; ambient temperature</li>
+          </ul>
+        </div>
+
+        <!-- Sleep Insights -->
+        <div class="feature-card fade-in fade-in-delay-3">
+          <div class="feature-icon feature-icon-sleep">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+            </svg>
+          </div>
+          <h3>Sleep Insights</h3>
+          <p>Sleep quality, duration, and movement patterns over time. Understand your baby's sleep cycles.</p>
+          <ul class="feature-details">
+            <li>Sleep/wake pattern analysis</li>
+            <li>Movement &amp; position tracking</li>
+            <li>Weekly sleep summaries</li>
+            <li>Developmental milestone insights</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== How It Works Section ===== -->
+  <section class="section how-it-works" id="how-it-works" aria-label="How It Works">
+    <div class="container">
+      <h2 class="section-title fade-in">How It Works</h2>
+      <p class="section-subtitle fade-in">
+        Three simple steps to start monitoring. No setup, no fuss.
+      </p>
+
+      <div class="timeline">
+        <!-- Step 1 -->
+        <div class="timeline-step fade-in">
+          <span class="step-number">1</span>
+          <div class="step-image">
+            <img src="/assets/product-mockup-swaddle.png" alt="SnugSense swaddle being wrapped around baby" loading="lazy">
+          </div>
+          <div class="step-content">
+            <h3>Wrap</h3>
+            <p>Wrap your baby in the SnugSense swaddle like any other blanket. The sensors are built into the fabric — nothing extra to attach.</p>
+            <p class="step-detail">Medical-grade sensors woven into soft, breathable organic cotton.</p>
+          </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="timeline-step fade-in">
+          <span class="step-number">2</span>
+          <div class="step-image">
+            <img src="/assets/app-ui-dashboard.png" alt="SnugSense app showing heart rate and temperature dashboard" loading="lazy">
+          </div>
+          <div class="step-content">
+            <h3>Connect</h3>
+            <p>The sensor pod auto-pairs via Bluetooth to the SnugSense app. No setup required. Just open the app and see your baby's vitals.</p>
+            <p class="step-detail">Bluetooth 5.2 LE — crystal clear connection within 30 feet.</p>
+          </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="timeline-step fade-in">
+          <span class="step-number">3</span>
+          <div class="step-image">
+            <img src="/assets/lifestyle-parent-phone.png" alt="Parent checking SnugSense app on phone while baby sleeps" loading="lazy">
+          </div>
+          <div class="step-content">
+            <h3>Relax</h3>
+            <p>Streams real-time data to your phone or optional bedside display. Set custom thresholds for alerts. Share data with your pediatrician.</p>
+            <p class="step-detail">14-18 days of battery life. Detachable sensor pod for easy washing.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Product Section ===== -->
+  <section class="section product" id="product" aria-label="Product">
+    <div class="container">
+      <h2 class="section-title fade-in">The SnugSense Swaddle</h2>
+      <p class="section-subtitle fade-in">
+        Monitoring you can trust, wrapped in comfort they'll love.
+      </p>
+
+      <div class="product-grid">
+        <div class="product-image fade-in fade-in-delay-1">
+          <img src="/assets/sensor-pod-detail.png" alt="SnugSense sensor pod detail — small, unobtrusive, rounded" loading="lazy">
+        </div>
+
+        <div class="product-info fade-in fade-in-delay-2">
+          <h2>Comfort you trust. Data you can see.</h2>
+          <p>
+            Every SnugSense swaddle is crafted from the softest organic cotton-bamboo blend, 
+            with precision sensors seamlessly integrated. The detachable sensor pod is smaller 
+            than a credit card and stays securely in place through every snuggle, feeding, 
+            and bedtime story.
+          </p>
+
+          <table class="product-specs">
+            <tr>
+              <td>Materials</td>
+              <td>Organic cotton / bamboo blend</td>
+            </tr>
+            <tr>
+              <td>Sensor</td>
+              <td>Medical-grade PPG + thermistor</td>
+            </tr>
+            <tr>
+              <td>Battery</td>
+              <td>14–18 days per charge</td>
+            </tr>
+            <tr>
+              <td>Washable</td>
+              <td>Yes — detach pod, machine wash swaddle</td>
+            </tr>
+            <tr>
+              <td>Wireless</td>
+              <td>Bluetooth 5.2 LE</td>
+            </tr>
+            <tr>
+              <td>Colors</td>
+              <td>
+                <div class="product-colors">
+                  <span class="color-swatch active" style="background: #F5E6D3;" title="Cream" aria-label="Cream color"></span>
+                  <span class="color-swatch" style="background: #E8A4B8;" title="Blush" aria-label="Blush color"></span>
+                  <span class="color-swatch" style="background: #8E9EAB;" title="Slate" aria-label="Slate color"></span>
+                </div>
+              </td>
+            </tr>
+          </table>
+
+          <div class="product-price">
+            $49.99 <small>— includes 1 swaddle + sensor pod + charging dock</small>
+          </div>
+
+          <div class="product-subscribe">
+            <p class="subscribe-note">+ <strong>$9.99/month</strong> for historical insights, trends &amp; pediatrician data sharing</p>
+          </div>
+
+          <a href="https://buy.stripe.com/eVqdR93mAeTNbZm5tibV600" class="btn btn-primary" target="_blank">Buy Now — $49.99</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Testimonials Section ===== -->
+  <section class="section testimonials" id="testimonials" aria-label="Testimonials">
+    <div class="container">
+      <h2 class="section-title fade-in">Loved by Parents</h2>
+      <p class="section-subtitle fade-in">
+        Join 500+ waitlist parents who trust SnugSense for their little one's sleep.
+      </p>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card fade-in fade-in-delay-1">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">
+            "I've tried three different monitors. SnugSense is the first one that 
+            actually stays put all night. My daughter sleeps better, and so do I."
+          </p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">S</div>
+            <div>
+              <div class="testimonial-name">Sarah M.</div>
+              <div class="testimonial-role">Mom of 4-month-old</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card fade-in fade-in-delay-2">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">
+            "The temperature monitoring caught my son's fever before I noticed any 
+            symptoms. This is more than a gadget — it's peace of mind I didn't know I needed."
+          </p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">J</div>
+            <div>
+              <div class="testimonial-name">James K.</div>
+              <div class="testimonial-role">Dad of newborn twins</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card fade-in fade-in-delay-3">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">
+            "I love that there's nothing extra to clip on or wrap around. The swaddle 
+            is just a swaddle — except it tells me her heart rate. Genius."
+          </p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">E</div>
+            <div>
+              <div class="testimonial-name">Emma R.</div>
+              <div class="testimonial-role">First-time mom</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p class="testimonials-cta fade-in">
+        Join 500+ parents already on the waitlist →
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== Waitlist / Pre-Order Section ===== -->
+  <section class="section waitlist" id="waitlist" aria-label="Join the waitlist">
+    <div class="container">
+      <h2 class="section-title fade-in">Be the first to know.</h2>
+      <p class="section-subtitle fade-in">
+        Get early access, exclusive pre-order pricing, and launch updates straight to your inbox.
+      </p>
+
+      <form class="waitlist-form fade-in" id="waitlist-form" novalidate>
+        <input 
+          type="email" 
+          id="waitlist-email" 
+          placeholder="Enter your email address" 
+          required 
+          aria-label="Email address"
+          autocomplete="email"
+        >
+        <button type="submit" class="btn btn-white">Notify Me</button>
+      </form>
+
+      <div class="waitlist-success" id="waitlist-success">
+        <p>🎉 You're on the list!</p>
+        <small>We'll notify you at launch with exclusive pre-order pricing. No spam — ever.</small>
+      </div>
+
+      <p class="waitlist-disclaimer fade-in">No spam. Unsubscribe anytime.</p>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <img src="/assets/snugsense-logo.png" alt="SnugSense" loading="lazy">
+        </div>
+        <p>
+          Peace of mind, softly wrapped. SnugSense makes smart monitoring 
+          feel like second nature — for you and your baby.
+        </p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+            </svg>
+          </a>
+          <a href="#" aria-label="Facebook">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+            </svg>
+          </a>
+          <a href="#" aria-label="Twitter / X">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 4l11.733 16h4.267l-11.733 -16zM4 20l6.768 -6.768M17.532 4.532l-5.768 5.768"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div>
+        <h4>Product</h4>
+        <div class="footer-links">
+          <a href="#features">Features</a>
+          <a href="#how-it-works">How It Works</a>
+          <a href="#product">Specifications</a>
+          <a href="#testimonials">Reviews</a>
+          <a href="#waitlist">Pre-Order</a>
+        </div>
+      </div>
+
+      <div>
+        <h4>Support</h4>
+        <div class="footer-links">
+          <a href="#">FAQ</a>
+          <a href="#">Shipping &amp; Returns</a>
+          <a href="#">Warranty</a>
+          <a href="#">Contact Us</a>
+          <a href="#">Safety Guide</a>
+        </div>
+      </div>
+
+      <div>
+        <h4>Legal</h4>
+        <div class="footer-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">HIPAA Compliance</a>
+          <a href="#">Regulatory</a>
+          <a href="#">Accessibility</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      &copy; 2026 SnugSense. All rights reserved. | Peace of mind, softly wrapped.
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="/js/main.js" defer></script>
+</body>
+</html>
